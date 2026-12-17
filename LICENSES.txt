@@ -1,0 +1,2 @@
+silero.onnx — Silero v5_cis_base_nostress, MIT (github.com/snakers4/silero-models)
+accent/* — RUAccent, ruaccent/accentuator, MIT (huggingface.co/ruaccent/accentuator)
